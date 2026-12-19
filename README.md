@@ -1,10 +1,11 @@
-<div align="center">
+<div align="CivicResolve">
+   
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
 # Run and deploy your AI Studio app
 
-This contains everything you need to run your app locally.
+problem statement CivicResolve
 
 View your app in AI Studio: https://ai.studio/apps/0bef7210-d99f-409d-9628-48ea6c938b61
 
