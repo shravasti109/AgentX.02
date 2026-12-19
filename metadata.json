@@ -1,0 +1,6 @@
+{
+  "name": "CivicResolve",
+  "description": "AI-powered, evidence-driven civic intelligence and grievance resolution platform with satellite H3 clustering, fraud detection, weather risk modeling, and human-in-the-loop verification.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
